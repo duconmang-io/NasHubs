@@ -3,6 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- CSP: GitHub Pages không cho đặt header nên dùng thẻ meta (frame-ancestors không áp dụng qua meta). Thêm nguồn mới vào đây khi trang dùng dịch vụ ngoài khác. -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; media-src 'self'; connect-src 'self' https://firestore.googleapis.com; frame-src https://duconmang.io.vn; object-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Synology NAS Guides for Android &amp; iPhone – NasHubs</title>
 <meta name="description" content="Practical guides for managing a Synology NAS from your phone: DSM admin, files, Docker containers and secure remote access.">
 <meta name="theme-color" content="#1D2433">
